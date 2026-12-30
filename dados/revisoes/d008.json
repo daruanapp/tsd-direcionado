@@ -1,0 +1,60 @@
+{
+ "id": "d008",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "Paulo responde a quem valorizava cartas de recomendação",
+   "tipo": "histórico",
+   "fontes": [
+    "https://bible.usccb.org/bible/2corinthians/3",
+    "https://biblia.com/books/fsb/2Co3.5"
+   ],
+   "veredito": "confirmada",
+   "nota": "2 Coríntios 3.1-3",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "O texto comenta Êxodo 34.29-35",
+   "tipo": "bíblico",
+   "fontes": [
+    "https://biblia.com/books/fsb/2Co3.5",
+    "https://www.bsw.org/biblica/vol-96-2015/a-face-reflecting-glory-2-cor-3-18-in-its-literary-context-2-cor-3-1-4-15/583/"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Espelhos da época eram de metal polido",
+   "tipo": "histórico",
+   "fontes": [
+    "https://biblegateway.com/resources/encyclopedia-of-the-bible/Mirror",
+    "https://www.biblegateway.com/resources/ivp-nt/Freedom-New-Covenant-Minister"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "O verbo pode ser contemplar ou refletir",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://www.biblegateway.com/resources/ivp-nt/Freedom-New-Covenant-Minister",
+    "https://www.bsw.org/biblica/vol-96-2015/a-face-reflecting-glory-2-cor-3-18-in-its-literary-context-2-cor-3-1-4-15/583/"
+   ],
+   "veredito": "confirmada",
+   "nota": "As traduções se dividem, e o estudo diz isso",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "A mudança é contínua e vem do Espírito",
+   "tipo": "teológico",
+   "fontes": [
+    "https://www.biblegateway.com/resources/ivp-nt/Freedom-New-Covenant-Minister"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "página aberta"
+  }
+ ]
+}

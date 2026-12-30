@@ -6,6 +6,7 @@ Um ano de estudo bíblico sobre Jesus, com base em Mateus. Site: https://daruana
 |---|---|
 | `dados/plano.json` | As 50 semanas e os 250 dias: trecho, título, marca do caráter e prática |
 | `dados/estudos/` | Um arquivo por dia. A rotina da madrugada cria os próximos |
+| `dados/revisoes/` | A revisão de cada estudo: afirmação, fonte e veredito. Sem ela, o conferidor barra o estudo |
 | `dados/guia.json` | As regras que a rotina segue e as mudanças em vigor |
 | `dados/pedidos.json` | Resposta da rotina a cada pedido feito na aba Ajustes |
 | `dados/rotina.json` | Quando a rotina rodou e se houve problema |

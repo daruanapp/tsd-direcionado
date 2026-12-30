@@ -1,0 +1,54 @@
+{
+ "id": "d010",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "Obras no plural, fruto no singular",
+   "tipo": "bíblico",
+   "fontes": [
+    "https://www.biblegateway.com/resources/nivac-sample/Gal.5.22-Gal.5.25"
+   ],
+   "veredito": "confirmada",
+   "nota": "Gálatas 5.19 e Gálatas 5.22",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "O singular significa um conjunto",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://www.biblegateway.com/resources/nivac-sample/Gal.5.22-Gal.5.25"
+   ],
+   "veredito": "ajustada",
+   "nota": "Há duas leituras. Agora aparecem as duas",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "O verbo de Gálatas 5.25 é seguir em linha, no passo",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Freedom-Moral-Transformation"
+   ],
+   "veredito": "confirmada",
+   "nota": "Grego stoicheō",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "A lista é um retrato de Jesus",
+   "tipo": "teológico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Freedom-Moral-Transformation"
+   ],
+   "veredito": "interpretação sinalizada",
+   "nota": "O comentário da IVP faz essa leitura. Paulo não a afirma, e o estudo avisa",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Há cinco mulheres em Mateus 1.1-17",
+   "tipo": "bíblico",
+   "fontes": [],
+   "veredito": "confirmada",
+   "nota": "Mateus 1.3, Mateus 1.5, Mateus 1.6 e Mateus 1.16",
+   "conferida": "texto bíblico"
+  }
+ ]
+}

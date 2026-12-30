@@ -1,0 +1,47 @@
+{
+ "id": "d006",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "A videira era figura de Israel no Antigo Testamento",
+   "tipo": "bíblico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His"
+   ],
+   "veredito": "confirmada",
+   "nota": "Isaías 5.1-7 e Salmo 80.8-16",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "O lavrador corta ramos sem fruto e poda os que dão fruto",
+   "tipo": "histórico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His",
+    "https://www.biblegateway.com/resources/asbury-bible-commentary/3-allegory-of-the-vine-15-1-17"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Há leituras diferentes sobre os ramos tirados",
+   "tipo": "teológico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His"
+   ],
+   "veredito": "confirmada",
+   "nota": "As duas principais aparecem, sem escolher lado",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "A fala é da última noite, depois do lava-pés",
+   "tipo": "bíblico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His"
+   ],
+   "veredito": "confirmada",
+   "nota": "João 13–17",
+   "conferida": "página aberta"
+  }
+ ]
+}

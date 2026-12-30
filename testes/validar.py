@@ -35,6 +35,37 @@ def citacoes(t):
     return ruins
 DIAS = r'\b(ontem|amanhã|segunda-feira|terça-feira|quarta-feira|quinta-feira|sexta-feira|sábado de manhã|janeiro|fevereiro|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b'
 
+def confiavel(u):
+    m = re.match(r'https://([^/?#]+)([^?#]*)', u or '')
+    if not m: return False
+    host, alvo = m[1].lower(), (m[1] + m[2]).lower()
+    for c in guia['fontesConfiaveis']:
+        if c.startswith('.'):
+            if host.endswith(c): return True
+        elif '/' in c:
+            d, _, cam = c.partition('/')
+            if (host == d or host.endswith('.' + d)) and alvo[len(host) + 1:].startswith(cam): return True
+        elif host == c or host.endswith('.' + c): return True
+    return False
+
+def revisao(i, fontes):
+    """Sem revisão registrada, com fonte confiável para cada fato, o estudo não passa."""
+    er = [f"fonte fora da lista de confiáveis: {x.get('u')}" for x in fontes if not confiavel(x.get('u'))]
+    try: r = ler(f'revisoes/{i}.json')
+    except FileNotFoundError: return er + ['falta a revisão em dados/revisoes']
+    it = r.get('itens') or []
+    if r.get('id') != i or len(it) < 4: er.append('revisão com menos de quatro itens')
+    for x in it:
+        a = (x.get('afirmacao') or '')[:60]
+        if x.get('veredito') not in ('confirmada', 'ajustada', 'interpretação sinalizada'): er.append(f'revisão sem veredito válido: "{a}"')
+        if x.get('tipo') not in ('histórico', 'linguístico', 'teológico', 'bíblico'): er.append(f'revisão sem tipo: "{a}"')
+        if x.get('tipo') != 'bíblico' and not x.get('fontes'): er.append(f'revisão sem fonte: "{a}"')
+        if x.get('tipo') == 'bíblico' and not x.get('fontes') and not COMPLETA.search(x.get('nota', '')): er.append(f'revisão sem referência bíblica: "{a}"')
+        if x.get('veredito') == 'ajustada' and not x.get('nota'): er.append(f'ajuste sem explicação: "{a}"')
+        if x.get('conferida') not in ('página aberta', 'texto bíblico') and not (x.get('conferida') == 'trecho da busca' and i <= 'd010'): er.append(f'fonte não aberta na revisão: "{a}"')
+        er += [f'fonte fora da lista de confiáveis: {u}' for u in x.get('fontes') or [] if not confiavel(u)]
+    return er
+
 def conferir(i):
     e, erros, avisos = ler(f'estudos/{i}.json'), [], []
     s, d = plano[i]
@@ -61,6 +92,7 @@ def conferir(i):
     if len((e.get('noite') or {}).get('spoiler', '')) < 40: erros.append('spoiler vazio ou curto')
     f = e.get('fontes') or []
     if not f or any(not re.match(r'https://', x.get('u', '')) or not x.get('t') for x in f): erros.append('fontes sem título ou sem link https')
+    erros += revisao(i, f)
     if e.get('guiaVersao') != guia['versao']: avisos.append(f"guiaVersao {e.get('guiaVersao')}, guia {guia['versao']}")
     txt = json.dumps({k: v for k, v in e.items() if k not in ('fontes', 'geradoEm', 'titulo')}, ensure_ascii=False).replace('\\"', '"')
     for m in re.finditer(DIAS, txt, re.I): erros.append(f'palavra que depende da data: {m[0]}')

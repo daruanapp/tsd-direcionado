@@ -1,0 +1,66 @@
+{
+ "id": "d002",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "A palavra traduzida por servo é a mesma para escravo",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://www.cambridge.org/core/books/reconstructing-honor-in-roman-philippi/121979EF791C98D18374934E599F4395",
+    "https://www.biblestudytools.com/commentaries/csb-apologetics/philippians-2-footnotes.html"
+   ],
+   "veredito": "confirmada",
+   "nota": "Grego doulos",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Pela lei romana, o escravo era propriedade",
+   "tipo": "histórico",
+   "fontes": [
+    "https://ir.library.osaka-u.ac.jp/repo/ouka/all/54617/oulr063-171.pdf",
+    "https://digitalcommons.law.uga.edu/fac_artchop/458"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Escravos não decidiam nada e não tinham posição alguma",
+   "tipo": "histórico",
+   "fontes": [
+    "https://ir.library.osaka-u.ac.jp/repo/ouka/all/54617/oulr063-171.pdf"
+   ],
+   "veredito": "ajustada",
+   "nota": "Era exagero: alguns tinham funções de confiança. Texto trocado",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Havia escravos na igreja de Filipos",
+   "tipo": "histórico",
+   "fontes": [
+    "https://bmcr.brynmawr.edu/?p=22401"
+   ],
+   "veredito": "ajustada",
+   "nota": "Estimativa de Peter Oakes (16%). A resenha da Bryn Mawr questiona a precisão do modelo, por isso o texto diz \"é provável\" e \"discutido\"",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "\"Forma de Deus\" e \"forma de servo\" usam a mesma palavra",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://www.biblestudytools.com/commentaries/csb-apologetics/philippians-2-footnotes.html"
+   ],
+   "veredito": "confirmada",
+   "nota": "Grego morphē",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "A igreja começou com Lídia e o carcereiro",
+   "tipo": "bíblico",
+   "fontes": [],
+   "veredito": "confirmada",
+   "nota": "Atos 16.14-15 e Atos 16.27-34",
+   "conferida": "texto bíblico"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "d007",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "A palavra é a de ficar, permanecer, morar",
+   "tipo": "linguístico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His",
+    "https://www.biblegateway.com/resources/asbury-bible-commentary/3-allegory-of-the-vine-15-1-17"
+   ],
+   "veredito": "confirmada",
+   "nota": "Grego menō",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Permanecer é união com Jesus, e não uma visita",
+   "tipo": "teológico",
+   "fontes": [
+    "https://search.biblegateway.com/resources/ivp-nt/Jesus-Declares-He-Is-True-Vine-His"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Os discípulos já tinham pregado e curado",
+   "tipo": "bíblico",
+   "fontes": [],
+   "veredito": "ajustada",
+   "nota": "Ganhou a referência, Lucas 9.1-6",
+   "conferida": "texto bíblico"
+  },
+  {
+   "afirmacao": "Jesus depende do Pai",
+   "tipo": "bíblico",
+   "fontes": [],
+   "veredito": "confirmada",
+   "nota": "João 5.19",
+   "conferida": "texto bíblico"
+  }
+ ]
+}

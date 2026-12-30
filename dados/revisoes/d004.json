@@ -1,0 +1,61 @@
+{
+ "id": "d004",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "\"Senhor\" era título dado também a imperadores",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.sbl-site.org/wp-content/uploads/2025/01/Lordofthe_EntireWorld_Fantin_SPP.pdf",
+    "https://voice.dts.edu/digitalarticle/a-good-word-lord/"
+   ],
+   "veredito": "confirmada",
+   "nota": "Uso crescente no primeiro século, com Nero em destaque",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Filipos tinha culto ao imperador",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.cambridge.org/core/product/identifier/CBO9780511487972A021/type/BOOK_PART",
+    "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/1374"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "A frase desafiava a lealdade ao imperador",
+   "tipo": "histórico",
+   "fontes": [
+    "https://voice.dts.edu/digitalarticle/a-good-word-lord/",
+    "https://www.sbl-site.org/wp-content/uploads/2025/01/Lordofthe_EntireWorld_Fantin_SPP.pdf",
+    "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/1374"
+   ],
+   "veredito": "ajustada",
+   "nota": "Há debate. Agora diz \"vários estudiosos entendem\"",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Paulo aplica Isaías 45.23 a Jesus",
+   "tipo": "bíblico",
+   "fontes": [
+    "https://www.cambridge.org/core/product/00B102B84ADC519DB2EA214284F9BE8D/core-reader",
+    "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/1374"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "É uma das afirmações mais fortes sobre Cristo",
+   "tipo": "teológico",
+   "fontes": [
+    "https://www.cambridge.org/core/product/00B102B84ADC519DB2EA214284F9BE8D/core-reader"
+   ],
+   "veredito": "ajustada",
+   "nota": "Agora atribuída a muitos cristãos",
+   "conferida": "trecho da busca"
+  }
+ ]
+}

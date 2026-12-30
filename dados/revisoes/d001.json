@@ -1,0 +1,76 @@
+{
+ "id": "d001",
+ "revisadoEm": "2026-12-30",
+ "itens": [
+  {
+   "afirmacao": "Filipos era colônia romana",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.worldhistory.org/Philippi/",
+    "https://www.cambridge.org/core/books/reconstructing-honor-in-roman-philippi/121979EF791C98D18374934E599F4395"
+   ],
+   "veredito": "confirmada",
+   "nota": "Também em Atos 16.12",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Na elite romana, a vida pública era uma sequência de cargos",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.cambridge.org/core/books/reconstructing-honor-in-roman-philippi/121979EF791C98D18374934E599F4395"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Inscrições mostram busca de títulos também fora da elite, em grupos religiosos",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.cambridge.org/core/product/identifier/CBO9780511487972A021/type/BOOK_PART"
+   ],
+   "veredito": "confirmada",
+   "nota": "",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Cidadãos romanos eram em geral poupados da cruz",
+   "tipo": "histórico",
+   "fontes": [
+    "https://www.worldhistory.org/Crucifixion/",
+    "https://www.attalus.org/cicero/rab_perd.html"
+   ],
+   "veredito": "confirmada",
+   "nota": "Havia exceções, por isso \"em geral\"",
+   "conferida": "página aberta"
+  },
+  {
+   "afirmacao": "Hellerman lê Filipenses 2 como carreira de honra invertida",
+   "tipo": "teológico",
+   "fontes": [
+    "https://www.cambridge.org/core/books/reconstructing-honor-in-roman-philippi/121979EF791C98D18374934E599F4395"
+   ],
+   "veredito": "interpretação sinalizada",
+   "nota": "Atribuída ao autor",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "O esvaziar não é perder a divindade",
+   "tipo": "teológico",
+   "fontes": [
+    "https://www.biblestudytools.com/commentaries/csb-apologetics/philippians-2-footnotes.html"
+   ],
+   "veredito": "confirmada",
+   "nota": "Apresentada como a leitura cristã histórica",
+   "conferida": "trecho da busca"
+  },
+  {
+   "afirmacao": "Paulo está preso ao escrever",
+   "tipo": "bíblico",
+   "fontes": [],
+   "veredito": "confirmada",
+   "nota": "Filipenses 1.7 e Filipenses 1.13",
+   "conferida": "texto bíblico"
+  }
+ ]
+}
