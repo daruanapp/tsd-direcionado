@@ -98,7 +98,7 @@ const reserva=d=>({titulo:d.titulo,reserva:true,leitura:'Leia aqui e depois na s
 
 /* ---------- estudo da manhã ---------- */
 function telaManha(d,e){const s=semanaDe(d),f=prog.feitos[d.id],T=[['orar','Orar',1],['ler','Ler',4],['entender','Entender',8],['responder','Responder',8],['fechar','Fechar',4]];
- const h=k=>`<h2>${T[k][1]}<small>${T[k][2]} min</small></h2>`;
+ const h=k=>`<h2>${T[k][1]} <small>${T[k][2]} min</small></h2>`;
  return `<div class="tit"><p class="mute">Dia ${d.n} · semana ${s.n} · 25 minutos</p><h1>${esc(d.titulo)}</h1><p>${esc(rot(d.ref))} · marca do caráter: <b>${esc(d.marca)}</b></p></div>${praticaBox(s)}
 <div class="passos">${T.map(([i,n])=>`<a href="#" data-a="passo" data-v="${i}">${n}</a>`).join('')}</div>
 <section class="passo" id="p-orar">${h(0)}<p class="ora">${esc(e.oracao)}</p></section>
