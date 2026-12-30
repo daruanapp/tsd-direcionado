@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict'; import test from 'node:test'; import fs from 'node:fs'; import { createRequire } from 'node:module';
+const T=createRequire(import.meta.url)('targaryen'); const regras=JSON.parse(fs.readFileSync('../firebase/regras.json','utf8'));
+const g=(uid)=>({uid,token:{firebase:{sign_in_provider:'google.com'}}}), anon=(uid)=>({uid,token:{firebase:{sign_in_provider:'anonymous'}}});
+let db=T.database(regras,null);
+// recria o banco a cada gravação: a biblioteca guarda o último usuário quando recebe null
+const limpo=d=>d.root.$value();
+const w=(a,p,v)=>{const r=db.as(a).write('/segueme'+p,v);if(r.allowed)db=T.database(regras,limpo(r.newDatabase));return r.allowed}, up=(a,p,v)=>{const r=db.as(a).update('/segueme'+p,v);if(r.allowed)db=T.database(regras,limpo(r.newDatabase));return r.allowed}, l=(a,p)=>db.as(a).read('/segueme'+p).allowed;
+test('dono: só o primeiro, e só com Google',()=>{assert(!w(null,'/dono','x'));assert(!w(anon('a'),'/dono','a'));assert(!w(g('daruan'),'/dono','outro'));assert(!l(g('daruan'),'/dono'));assert(w(g('daruan'),'/dono','daruan'));assert(!w(g('bia'),'/dono','bia'));assert(!w(g('daruan'),'/dono',null));assert(l(g('daruan'),'/dono'));assert(!l(g('bia'),'/dono'))});
+test('cada um só no que é seu',()=>{assert(up(g('bia'),'/pessoas/bia/progresso',{'feitos/d001':'2027-01-04'}));assert(up(g('bia'),'/pessoas/bia/notas/d001',{r1:'xx.yy',l1:'aa'}));assert(w(g('bia'),'/pessoas/bia/inicio','2027-01-04'));assert(w(g('bia'),'/pessoas/bia/chave','abc'));
+ for(const a of [g('daruan'),g('caio'),anon('bia'),null]){assert(!l(a,'/pessoas/bia'),'leu: '+JSON.stringify(a));assert(!l(a,'/pessoas/bia/notas/d001'));assert(!up(a,'/pessoas/bia/progresso',{'feitos/d002':'2027-01-05'}))}
+ assert(l(g('bia'),'/pessoas/bia/notas'));assert(!l(g('daruan'),'/pessoas'));assert(!l(g('daruan'),''));assert(!l(g('bia'),'/'))});
+test('formatos',()=>{const b=g('bia');assert(!up(b,'/pessoas/bia/progresso',{'feitos/d001':'ontem'}));assert(!up(b,'/pessoas/bia/progresso',{'feitos/zzz':'2027-01-04'}));assert(!up(b,'/pessoas/bia/progresso',{'outros/d001':'2027-01-04'}));assert(!up(b,'/pessoas/bia/notas/d001',{r1:'x'.repeat(40001)}));assert(!up(b,'/pessoas/bia/notas/d001',{r1:5}));assert(!w(b,'/pessoas/bia/lixo','x'));assert(up(b,'/pessoas/bia/progresso',{'feitos/d001':null}));assert(up(b,'/pessoas/bia/progresso',{'revisoes/s02':'2027-01-16','revisoes/ab':'2027-01-16'}))});
+test('ajustes só do dono',()=>{const p={texto:'mais contexto',em:'2027-01-04T10:00:00Z'};assert(!w(g('bia'),'/pedidos/p1',p));assert(!w(null,'/pedidos/p1',p));assert(!w(anon('daruan'),'/pedidos/p1',p));assert(w(g('daruan'),'/pedidos/p1',p));assert(!w(g('bia'),'/pedidos/p1',null));assert(l(null,'/pedidos'));assert(!w(g('daruan'),'/pedidos/p2',{texto:'',em:'x'}));
+ assert(w(g('daruan'),'/ritmo',{feitos:3,iniciados:'d004'}));assert(!w(g('bia'),'/ritmo',{feitos:200}));assert(!w(g('daruan'),'/ritmo',{feitos:999}));assert(l(null,'/ritmo'))});
+test('apagar os próprios dados',()=>{assert(!w(g('caio'),'/pessoas/bia',null));assert(w(g('bia'),'/pessoas/bia',null))});
