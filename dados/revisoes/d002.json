@@ -1,6 +1,6 @@
 {
  "id": "d002",
- "revisadoEm": "2026-12-30",
+ "revisadoEm": "2026-12-31",
  "itens": [
   {
    "afirmacao": "A palavra traduzida por servo é a mesma para escravo",
@@ -22,17 +22,17 @@
    ],
    "veredito": "confirmada",
    "nota": "",
-   "conferida": "trecho da busca"
+   "conferida": "página aberta"
   },
   {
    "afirmacao": "Escravos não decidiam nada e não tinham posição alguma",
    "tipo": "histórico",
    "fontes": [
-    "https://ir.library.osaka-u.ac.jp/repo/ouka/all/54617/oulr063-171.pdf"
+    "https://www.worldhistory.org/article/629/slavery-in-the-roman-world/"
    ],
    "veredito": "ajustada",
-   "nota": "Era exagero: alguns tinham funções de confiança. Texto trocado",
-   "conferida": "trecho da busca"
+   "nota": "Era exagero. A fonte cita escravos em contabilidade e ensino, sempre como propriedade de alguém. Texto trocado",
+   "conferida": "página aberta"
   },
   {
    "afirmacao": "Havia escravos na igreja de Filipos",
@@ -48,11 +48,11 @@
    "afirmacao": "\"Forma de Deus\" e \"forma de servo\" usam a mesma palavra",
    "tipo": "linguístico",
    "fontes": [
-    "https://www.biblestudytools.com/commentaries/csb-apologetics/philippians-2-footnotes.html"
+    "https://biblia.com/books/jpcs70eph01/Php2.6"
    ],
    "veredito": "confirmada",
    "nota": "Grego morphē",
-   "conferida": "trecho da busca"
+   "conferida": "página aberta"
   },
   {
    "afirmacao": "A igreja começou com Lídia e o carcereiro",

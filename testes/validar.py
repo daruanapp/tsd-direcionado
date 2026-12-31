@@ -93,6 +93,9 @@ def conferir(i):
     f = e.get('fontes') or []
     if not f or any(not re.match(r'https://', x.get('u', '')) or not x.get('t') for x in f): erros.append('fontes sem título ou sem link https')
     erros += revisao(i, f)
+    corpo = json.dumps({k: v for k, v in e.items() if k != 'fontes'}, ensure_ascii=False)
+    for m in re.finditer(r'(?:Gênesis|Êxodo|Salmos?|Isaías|Jeremias|Ezequiel|Mateus|Marcos|Lucas|João|Atos|Romanos|Coríntios|Gálatas|Efésios|Filipenses|Colossenses|Hebreus|Tiago|Pedro|Apocalipse) \d+(?!\d|\.\d)', corpo):
+        erros.append(f'referência sem versículo: "{m[0]}"')
     if e.get('guiaVersao') != guia['versao']: avisos.append(f"guiaVersao {e.get('guiaVersao')}, guia {guia['versao']}")
     txt = json.dumps({k: v for k, v in e.items() if k not in ('fontes', 'geradoEm', 'titulo')}, ensure_ascii=False).replace('\\"', '"')
     for m in re.finditer(DIAS, txt, re.I): erros.append(f'palavra que depende da data: {m[0]}')

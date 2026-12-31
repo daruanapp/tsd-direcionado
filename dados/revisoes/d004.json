@@ -1,6 +1,6 @@
 {
  "id": "d004",
- "revisadoEm": "2026-12-30",
+ "revisadoEm": "2026-12-31",
  "itens": [
   {
    "afirmacao": "\"Senhor\" era título dado também a imperadores",
@@ -17,12 +17,11 @@
    "afirmacao": "Filipos tinha culto ao imperador",
    "tipo": "histórico",
    "fontes": [
-    "https://www.cambridge.org/core/product/identifier/CBO9780511487972A021/type/BOOK_PART",
-    "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/1374"
+    "https://bmcr.brynmawr.edu/2020/2020.03.34/"
    ],
    "veredito": "confirmada",
-   "nota": "",
-   "conferida": "trecho da busca"
+   "nota": "O conselho da cidade elegia todo ano os sacerdotes do culto ao imperador",
+   "conferida": "página aberta"
   },
   {
    "afirmacao": "A frase desafiava a lealdade ao imperador",
@@ -45,7 +44,7 @@
    ],
    "veredito": "confirmada",
    "nota": "",
-   "conferida": "trecho da busca"
+   "conferida": "página aberta"
   },
   {
    "afirmacao": "É uma das afirmações mais fortes sobre Cristo",
@@ -55,7 +54,7 @@
    ],
    "veredito": "ajustada",
    "nota": "Agora atribuída a muitos cristãos",
-   "conferida": "trecho da busca"
+   "conferida": "página aberta"
   }
  ]
 }
